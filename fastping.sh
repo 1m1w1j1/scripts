@@ -4,7 +4,7 @@
 #Specifies SUBNET for command line, uses 192.168.1 if blank"
 SUBNET=${1:-"192.168.1"}
 #Batch Size, 20 if left blank"
-BATCH_SIZE=$2:-20}
+BATCH_SIZE=${2:-20}
 
 echo "Scanning subnet: $SUBNET.0/24"
 echo "Batch size: $BATCH_SIZE"
